@@ -1,0 +1,52 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Logs and test artifacts
+*.log
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Private catalogue documents
+data/catalogues/*.pdf
+
+# Extracted catalogue reference images
+data/processed/product_references/
+
+# Generated files and temporary uploads
+data/processed/generated_visualizations/
+data/processed/visualization_inputs/
+data/uploads/
+backend/uploads/
+backend/temp/

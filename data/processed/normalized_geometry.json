@@ -1,0 +1,341 @@
+{
+    "schema_version": "1.0.0",
+    "source_file": "sample_floorplan.dxf",
+    "coordinate_unit": "meters",
+    "rooms": [
+        {
+            "id": "room_1",
+            "name": "LIVING & DINING ROOM",
+            "room_type": "living",
+            "area_m2": 27,
+            "perimeter_m": 21,
+            "ceiling_height_m": 2.8,
+            "wall_area_m2": 58.8,
+            "centroid": {
+                "x": 2.25,
+                "y": 3.0
+            },
+            "label_point": {
+                "x": 2.25,
+                "y": 3.0
+            },
+            "polygon": [
+                {
+                    "x": 0.0,
+                    "y": 6.0
+                },
+                {
+                    "x": 4.5,
+                    "y": 6.0
+                },
+                {
+                    "x": 4.5,
+                    "y": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0
+                }
+            ],
+            "detected_labels": [
+                "LIVING & DINING ROOM"
+            ],
+            "confidence": "high",
+            "is_approved": true,
+            "bounding_dimensions_cad": {
+                "width": 4500,
+                "length": 6000
+            },
+            "bounding_dimensions_m": {
+                "width": 4.5,
+                "length": 6.0
+            }
+        },
+        {
+            "id": "room_2",
+            "name": "MASTER BEDROOM",
+            "room_type": "master_bedroom",
+            "area_m2": 12.25,
+            "perimeter_m": 14,
+            "ceiling_height_m": 2.8,
+            "wall_area_m2": 39.2,
+            "centroid": {
+                "x": 6.25,
+                "y": 4.25
+            },
+            "label_point": {
+                "x": 6.25,
+                "y": 4.25
+            },
+            "polygon": [
+                {
+                    "x": 8.0,
+                    "y": 6.0
+                },
+                {
+                    "x": 8.0,
+                    "y": 2.5
+                },
+                {
+                    "x": 4.5,
+                    "y": 2.5
+                },
+                {
+                    "x": 4.5,
+                    "y": 6.0
+                }
+            ],
+            "detected_labels": [
+                "MASTER BEDROOM"
+            ],
+            "confidence": "high",
+            "is_approved": true,
+            "bounding_dimensions_cad": {
+                "width": 3500,
+                "length": 3500
+            },
+            "bounding_dimensions_m": {
+                "width": 3.5,
+                "length": 3.5
+            }
+        },
+        {
+            "id": "room_3",
+            "name": "BATHROOM",
+            "room_type": "bathroom",
+            "area_m2": 8.75,
+            "perimeter_m": 12,
+            "ceiling_height_m": 2.8,
+            "wall_area_m2": 33.6,
+            "centroid": {
+                "x": 6.25,
+                "y": 1.25
+            },
+            "label_point": {
+                "x": 6.25,
+                "y": 1.25
+            },
+            "polygon": [
+                {
+                    "x": 4.5,
+                    "y": 2.5
+                },
+                {
+                    "x": 8.0,
+                    "y": 2.5
+                },
+                {
+                    "x": 8.0,
+                    "y": 0.0
+                },
+                {
+                    "x": 4.5,
+                    "y": 0.0
+                }
+            ],
+            "detected_labels": [
+                "BATHROOM"
+            ],
+            "confidence": "high",
+            "is_approved": true,
+            "bounding_dimensions_cad": {
+                "width": 3500,
+                "length": 2500
+            },
+            "bounding_dimensions_m": {
+                "width": 3.5,
+                "length": 2.5
+            }
+        }
+    ],
+    "structural_elements": {
+        "walls": [
+            {
+                "id": "wall_1",
+                "layer": "WALLS",
+                "start": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "end": {
+                    "x": 8.0,
+                    "y": 0.0
+                },
+                "length_m": 8
+            },
+            {
+                "id": "wall_2",
+                "layer": "WALLS",
+                "start": {
+                    "x": 8.0,
+                    "y": 0.0
+                },
+                "end": {
+                    "x": 8.0,
+                    "y": 6.0
+                },
+                "length_m": 6
+            },
+            {
+                "id": "wall_3",
+                "layer": "WALLS",
+                "start": {
+                    "x": 8.0,
+                    "y": 6.0
+                },
+                "end": {
+                    "x": 0.0,
+                    "y": 6.0
+                },
+                "length_m": 8
+            },
+            {
+                "id": "wall_4",
+                "layer": "WALLS",
+                "start": {
+                    "x": 0.0,
+                    "y": 6.0
+                },
+                "end": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "length_m": 6
+            },
+            {
+                "id": "wall_5",
+                "layer": "WALLS",
+                "start": {
+                    "x": 4.5,
+                    "y": 0.0
+                },
+                "end": {
+                    "x": 4.5,
+                    "y": 6.0
+                },
+                "length_m": 6
+            },
+            {
+                "id": "wall_6",
+                "layer": "WALLS",
+                "start": {
+                    "x": 4.5,
+                    "y": 2.5
+                },
+                "end": {
+                    "x": 8.0,
+                    "y": 2.5
+                },
+                "length_m": 3.5
+            }
+        ],
+        "columns": [
+            {
+                "id": "col_1",
+                "layer": "COLUMNS",
+                "centroid": {
+                    "x": 0.0,
+                    "y": 0.0
+                },
+                "area_m2": 0.071,
+                "radius_m": 0.15,
+                "polygon": []
+            },
+            {
+                "id": "col_2",
+                "layer": "COLUMNS",
+                "centroid": {
+                    "x": 8.0,
+                    "y": 0.0
+                },
+                "area_m2": 0.071,
+                "radius_m": 0.15,
+                "polygon": []
+            },
+            {
+                "id": "col_3",
+                "layer": "COLUMNS",
+                "centroid": {
+                    "x": 8.0,
+                    "y": 6.0
+                },
+                "area_m2": 0.071,
+                "radius_m": 0.15,
+                "polygon": []
+            },
+            {
+                "id": "col_4",
+                "layer": "COLUMNS",
+                "centroid": {
+                    "x": 0.0,
+                    "y": 6.0
+                },
+                "area_m2": 0.071,
+                "radius_m": 0.15,
+                "polygon": []
+            },
+            {
+                "id": "col_5",
+                "layer": "COLUMNS",
+                "centroid": {
+                    "x": 4.5,
+                    "y": 2.5
+                },
+                "area_m2": 0.071,
+                "radius_m": 0.15,
+                "polygon": []
+            }
+        ],
+        "windows": [],
+        "doors": [
+            {
+                "id": "door_1",
+                "layer": "DOORS",
+                "source": "door_arc",
+                "start": {
+                    "x": 1.0,
+                    "y": 0.0
+                },
+                "end": {
+                    "x": 1.8,
+                    "y": 0.0
+                },
+                "center": {
+                    "x": 1.4,
+                    "y": 0.0
+                },
+                "width_m": 0.8,
+                "connected_rooms": [
+                    "room_1"
+                ]
+            },
+            {
+                "id": "door_2",
+                "layer": "DOORS",
+                "source": "door_arc",
+                "start": {
+                    "x": 4.5,
+                    "y": 1.0
+                },
+                "end": {
+                    "x": 4.5,
+                    "y": 1.8
+                },
+                "center": {
+                    "x": 4.5,
+                    "y": 1.4
+                },
+                "width_m": 0.8,
+                "connected_rooms": [
+                    "room_1",
+                    "room_3"
+                ]
+            }
+        ]
+    },
+    "validation": {
+        "valid": true,
+        "errors": [],
+        "warnings": []
+    }
+}

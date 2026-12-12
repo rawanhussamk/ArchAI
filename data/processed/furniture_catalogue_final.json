@@ -1,0 +1,2149 @@
+[
+    {
+        "product_id": "furniture_page_11",
+        "name": "Alexis",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-038",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "H 53 x D 64 x H 84 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "H 53 x D 64 x H 84 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 11,
+            "specification_page": null
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Alexis\nChair\nThe Alexis chair in trendy bouclé fabric will quickly become your favorite piece \nof furniture in the dining room. A chair with a simple design that impresses with \nits comfort.\nH 53 x D 64 x H 84 cmC-038\nart n°\n*Metal can be \nin various colors \nChairs 09",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_13",
+        "name": "Alexis Veneer",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-038/1",
+        "dimensions": {
+            "width": 53.0,
+            "depth": 64.0,
+            "height": 84.0,
+            "unit": "cm",
+            "raw": "W 53 x D 64 x H 84 cm"
+        },
+        "size_options": [
+            {
+                "width": 53.0,
+                "depth": 64.0,
+                "height": 84.0,
+                "unit": "cm",
+                "raw": "W 53 x D 64 x H 84 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 13,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Alexis Veneer\nChair\nAlexis chair in a new look with a combination of veneer and fabric, which will \nsoon become your favorite piece of furniture in the dining room.\nW 53 x D 64 x H 84 cmC-038/1\nart n°\nChairs 11\nOak / Walnut",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_14",
+        "name": "Oasis",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-047/1",
+        "dimensions": {
+            "width": 53.0,
+            "depth": 59.0,
+            "height": 78.0,
+            "unit": "cm",
+            "raw": "W 53 x D 59 x H 78 cm"
+        },
+        "size_options": [
+            {
+                "width": 53.0,
+                "depth": 59.0,
+                "height": 78.0,
+                "unit": "cm",
+                "raw": "W 53 x D 59 x H 78 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 14,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Oasis\nChair\nThe Oasis dining chair stands out with its unique construction that combines \nwood plywood and upholstery fabric, making it different from traditional chairs. \nBack of the chair can be made in oak or walnut veneer.\nW 53 x D 59 x H 78 cmC-047/1\nart n°\nChairs12\nOak / Walnut",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_16",
+        "name": "Aurora",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-036",
+        "dimensions": {
+            "width": 51.0,
+            "depth": 58.0,
+            "height": 85.0,
+            "unit": "cm",
+            "raw": "W 51 x D 58 x H 85 cm"
+        },
+        "size_options": [
+            {
+                "width": 51.0,
+                "depth": 58.0,
+                "height": 85.0,
+                "unit": "cm",
+                "raw": "W 51 x D 58 x H 85 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 16,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Aurora\nChair\nThe Aurora dining chair brings striking elegance to any space, from home to \nrestaurant.\nLegs can be made of beech, oak or beech in colors.\nW 51 x D 58 x H 85 cm Legs:C-036\nart n°\nChairs14\n",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_19",
+        "name": "Evelyn",
+        "category": "Furniture",
+        "product_type": "Armchair",
+        "article_code": "C-029",
+        "dimensions": {
+            "width": 52.0,
+            "depth": 58.0,
+            "height": 79.0,
+            "unit": "cm",
+            "raw": "W 52 x D 58 x H 79 cm"
+        },
+        "size_options": [
+            {
+                "width": 52.0,
+                "depth": 58.0,
+                "height": 79.0,
+                "unit": "cm",
+                "raw": "W 52 x D 58 x H 79 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 19,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Evelyn\nArmchair\nEvelyn is an unique and anatomical chair, which thanks to its functionality and \nshape allows you to enjoy every moment, whether you are in the dining room, at \nwork, in a restaurant or cafeteria.\nLegs can be made of beech, oak or beech in colors.\nW 52 x D 58 x H 79 cm Legs:C-029 \nart n°\nChairs 17\n",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_20",
+        "name": "Naomi",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-034",
+        "dimensions": {
+            "width": 50.0,
+            "depth": 59.0,
+            "height": 85.0,
+            "unit": "cm",
+            "raw": "W 50 x D 59 x H 85 cm"
+        },
+        "size_options": [
+            {
+                "width": 50.0,
+                "depth": 59.0,
+                "height": 85.0,
+                "unit": "cm",
+                "raw": "W 50 x D 59 x H 85 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 20,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Naomi\nChair\nA functional dining chair model, with an ergonomic seat made of high\nquality materials. The comfort offered by the Naomi chair leaves \nno one indifferent.\nLegs can be made of beech, oak or beech in colors.\nW 50 x D 59 x H 85 cm Legs:C-034\nart n°\nChairs18",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_24",
+        "name": "Chloe",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-027",
+        "dimensions": {
+            "width": 47.0,
+            "depth": 57.0,
+            "height": 85.0,
+            "unit": "cm",
+            "raw": "W 47 x D 57 x H 85 cm"
+        },
+        "size_options": [
+            {
+                "width": 47.0,
+                "depth": 57.0,
+                "height": 85.0,
+                "unit": "cm",
+                "raw": "W 47 x D 57 x H 85 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 24,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Chloe\nChair\nA modern chair, designed according to the latest world trends. The Chloe chair \nis our best-seller, which with its unique design has enriched many homes and \ncatering facilities.\nLegs can be made of beech, oak or beech in colors.\nW 47 x D 57 x H 85 cmC-027\nart n°\nChairs22\nLegs:\n",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_26",
+        "name": "Chloe Metal",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-027 S",
+        "dimensions": {
+            "width": 47.0,
+            "depth": 57.0,
+            "height": 85.0,
+            "unit": "cm",
+            "raw": "W 47 x D 57 x H 85 cm"
+        },
+        "size_options": [
+            {
+                "width": 47.0,
+                "depth": 57.0,
+                "height": 85.0,
+                "unit": "cm",
+                "raw": "W 47 x D 57 x H 85 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 26,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Chloe Metal\nChair\nA modern chair, designed according to the latest world trends. The Chloe chair \nis our best-seller, which with its unique design has enriched many homes and \ncatering facilities.\nW 47 x D 57 x H 85 cm Legs:C-027 M\nC-027 S\nart n°\nChairs24",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_29",
+        "name": "Asya",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-039",
+        "dimensions": {
+            "width": 54.0,
+            "depth": 60.0,
+            "height": 86.0,
+            "unit": "cm",
+            "raw": "W 54 x D 60 x H 86 cm"
+        },
+        "size_options": [
+            {
+                "width": 54.0,
+                "depth": 60.0,
+                "height": 86.0,
+                "unit": "cm",
+                "raw": "W 54 x D 60 x H 86 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 29,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Asya\nChair\nThe Asya chair is a balance between quality and modern design. This model is \navailable with either solid wood legs or sleek metal legs, allowing you to choose \nthe perfect style to suit your preferences.\nW 54 x D 60 x H 86 cm Legs:C-039\nart n°\nC-039 S\nChairs 27",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_30",
+        "name": "Asya",
+        "category": "Furniture",
+        "product_type": "Armchair",
+        "article_code": "C-039 R",
+        "dimensions": {
+            "width": 54.0,
+            "depth": 60.0,
+            "height": 86.0,
+            "unit": "cm",
+            "raw": "W 54 x D 60 x H 86 cm"
+        },
+        "size_options": [
+            {
+                "width": 54.0,
+                "depth": 60.0,
+                "height": 86.0,
+                "unit": "cm",
+                "raw": "W 54 x D 60 x H 86 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 30,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Asya\nArmchair\nThe Asya armchair is a balance between quality and modern design. This model \nis available with either solid wood legs or sleek metal legs, allowing you to \nchoose the perfect style to suit your preferences.\nW 54 x D 60 x H 86 cm Legs:C-039 R \nart n°\nC-039 R S\nChairs28\n",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_33",
+        "name": "Carol",
+        "category": "Furniture",
+        "product_type": "Armchair",
+        "article_code": "C-041",
+        "dimensions": {
+            "width": 63.0,
+            "depth": 54.0,
+            "height": 78.0,
+            "unit": "cm",
+            "raw": "W 63 x D 54 x H 78 cm"
+        },
+        "size_options": [
+            {
+                "width": 63.0,
+                "depth": 54.0,
+                "height": 78.0,
+                "unit": "cm",
+                "raw": "W 63 x D 54 x H 78 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 33,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Carol\nArmchair\nThe Carol armchair is the perfect choice for those looking for comfort and style. \nWith its metal construction inside the saddle, this chair provides durability and \nquality that will last for years.\nThe construction of the legs can be made of both metal and wood.\nW 63 x D 54 x H 78 cm Legs:C-041\nart n°\nChairs 31\nC-041 S",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_34",
+        "name": "Emily",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-045",
+        "dimensions": {
+            "width": 47.0,
+            "depth": 57.0,
+            "height": 85.0,
+            "unit": "cm",
+            "raw": "W 47 x D 57 x H 85 cm"
+        },
+        "size_options": [
+            {
+                "width": 47.0,
+                "depth": 57.0,
+                "height": 85.0,
+                "unit": "cm",
+                "raw": "W 47 x D 57 x H 85 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 34,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Emily\nChair\nIntroducing the Emily chair that will transform your room into an oasis of \ncomfort and style. \nThe construction of the legs can be made of both metal and wood.\nW 47 x D 57 x H 85 cm Legs:C-045\nart n°\nChairs32",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_37",
+        "name": "Stackable",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-046",
+        "dimensions": {
+            "width": 50.0,
+            "depth": 59.0,
+            "height": 81.0,
+            "unit": "cm",
+            "raw": "W 50 x D 59 x H 81 cm"
+        },
+        "size_options": [
+            {
+                "width": 50.0,
+                "depth": 59.0,
+                "height": 81.0,
+                "unit": "cm",
+                "raw": "W 50 x D 59 x H 81 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 37,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Stackable\nChair\nThe Stackable chair allows for stacking, making it suitable for conference rooms. \nThe semicircular backrest makes this chair comfortable for everyone, regardless \nof height and weight.\nW 50 x D 59 x H 81 cmC-046\nart n°\n*Metal can be \nin various colors \nChairs 35",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_39",
+        "name": "Zoe",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-037",
+        "dimensions": {
+            "width": 47.0,
+            "depth": 60.0,
+            "height": 86.0,
+            "unit": "cm",
+            "raw": "W 47 x D 60 x H 86 cm"
+        },
+        "size_options": [
+            {
+                "width": 47.0,
+                "depth": 60.0,
+                "height": 86.0,
+                "unit": "cm",
+                "raw": "W 47 x D 60 x H 86 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 39,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Zoe\nChair\nA minimalist style chair that is proof that comfort and design go hand in \nhand. The Zoe chair is made of a metal construction, completely covered with \nhigh-quality furniture fabric. \nLegs can be made of beech, oak or beech in colors.\nW 47 x D 60 x H 86 cm Legs:C-037\nart n°\nChairs 37",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_40",
+        "name": "Zoe Metal",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-037 M",
+        "dimensions": {
+            "width": 47.0,
+            "depth": 60.0,
+            "height": 86.0,
+            "unit": "cm",
+            "raw": "W 47 x D 60 x H 86 cm"
+        },
+        "size_options": [
+            {
+                "width": 47.0,
+                "depth": 60.0,
+                "height": 86.0,
+                "unit": "cm",
+                "raw": "W 47 x D 60 x H 86 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 40,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Zoe Metal\nChair\nThe metal-legged chair is crafted with a special emphasis on unique design and \nultimate comfort. The seat is constructed of solid metal, fully upholstered with \nhigh-quality furniture fabric, which provides softness and elegance.\nW 47 x D 60 x H 86 cm Legs:C-037 M\nart n°\nC-037 S\nChairs38",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_44",
+        "name": "Katya",
+        "category": "Furniture",
+        "product_type": "Armchair",
+        "article_code": "C-032",
+        "dimensions": {
+            "width": 54.0,
+            "depth": 58.0,
+            "height": 81.0,
+            "unit": "cm",
+            "raw": "W 54 x D 58 x H 81 cm"
+        },
+        "size_options": [
+            {
+                "width": 54.0,
+                "depth": 58.0,
+                "height": 81.0,
+                "unit": "cm",
+                "raw": "W 54 x D 58 x H 81 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 44,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Katya\nArmchair\nUnique in its design, the Katya armchair with a soft armrest provides special \nsupport for your body. Designed for modern cafes and restaurants, and why not \nfor your dining room.\nLegs can be made of beech, oak or beech in colors.\nW 54 x D 58 x H 81 cmC-032\nart n°\nChairs42\nLegs:\n",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_46",
+        "name": "Bianca",
+        "category": "Furniture",
+        "product_type": "Chair",
+        "article_code": "C-028",
+        "dimensions": {
+            "width": 52.0,
+            "depth": 58.0,
+            "height": 79.0,
+            "unit": "cm",
+            "raw": "W 52 x D 58 x H 79 cm"
+        },
+        "size_options": [
+            {
+                "width": 52.0,
+                "depth": 58.0,
+                "height": 79.0,
+                "unit": "cm",
+                "raw": "W 52 x D 58 x H 79 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 46,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Bianca\nChair\nA modern chair with a retro design that is a perfect choice for industrial or mod-\nern interiors. If you want your restaurant, cafe or dining room to have a unique \nlook, then the Bianca chair is the right choice.\nLegs can be made of beech, oak or beech in colors.\nW 52 x D 58 x H 79 cmC-028\nart n°\nChairs44\nLegs:\n",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_49",
+        "name": "Anika",
+        "category": "Furniture",
+        "product_type": "Armchair",
+        "article_code": "C-025",
+        "dimensions": {
+            "width": 56.0,
+            "depth": 57.0,
+            "height": 87.0,
+            "unit": "cm",
+            "raw": "W 56 x D 57 x H 87 cm"
+        },
+        "size_options": [
+            {
+                "width": 56.0,
+                "depth": 57.0,
+                "height": 87.0,
+                "unit": "cm",
+                "raw": "W 56 x D 57 x H 87 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 49,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Anika\nArmchair\nThe Anika armchair, ideal as an office chair, restaurant chair, dining room chair \nor as a chair for your desk where you will work from the comfort of your home.\nLegs can be made of beech, oak or beech in colors.\nW 56 x D 57 x H 87 cm Legs:C-025\nart n°\nChairs 47",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_56",
+        "name": "Sfera",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-25",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160x90+48 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90+48 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90+48 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Oak\nMDF Walnut",
+            "leg_options": "MDF Oak\nMDF Walnut",
+            "extendable": false,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 56,
+            "specification_page": 57
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Sfera\nTable\nM-25\nart n°\nTables54",
+            "specification_page": "Tables 55\n160x90+48 cm \n180x90+48 cm\nFIXED\nSIZES\nTOP\nMDF Oak\nMDF Walnut\nLEGS\nMDF Oak\nMDF Walnut\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_58",
+        "name": "Cassini",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-22",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160x90 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90+48 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90+48 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Oak\nMDF Walnut\nLaminam",
+            "leg_options": "Metal Construction",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 58,
+            "specification_page": 59
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Cassini\nTable\nM-22\nart n°\nTables56\n",
+            "specification_page": "Tables 57\n160x90 cm\n180x90 cm\nFIXED\nSIZES\n160x90+48 cm\n180x90+48 cm\nTOP\nMDF Oak\nMDF Walnut\nLaminam\nLEGS\nMetal Construction\nEXTENDABLE\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_60",
+        "name": "Hugo",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-21",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160/90 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160/90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180/90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90+48 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90+48 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Oak\nMDF Walnut\nLaminam",
+            "leg_options": "Metal Construction",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 60,
+            "specification_page": 61
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Hugo\nTable\nM-21\nart n°\nTables58\n“The heart of every gathering.”",
+            "specification_page": "“The heart of every gathering.”\nTables 59\n160/90 cm\n180/90 cm\nFIXED\nSIZES\n160x90+48 cm\n180x90+48 cm\nTOP\nMDF Oak\nMDF Walnut\nLaminam\nLEGS\nMetal Construction\nEXTENDABLE\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_62",
+        "name": "Vega",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-17",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160/90+40 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160/90+40 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180/90+50 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Solid Wood Beech\n Solid Wood Oak",
+            "extendable": true,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 62,
+            "specification_page": 63
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Vega\nTable\nM-17\nart n°\nTables60\n",
+            "specification_page": "Tables 61\nSIZES\n160/90+40 cm\n180/90+50 cm\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\n Solid Wood Beech\n Solid Wood Oak\nEXTENDABLE\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_64",
+        "name": "Sirius",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-14",
+        "dimensions": null,
+        "size_options": [],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Metal Construction\nFIXED\nTables 63",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 64,
+            "specification_page": 65
+        },
+        "review_flags": [
+            "No measurement evidence extracted"
+        ],
+        "raw_evidence": {
+            "product_page": "Sirius\nTable\nM-14\nart n°\nTables62\n",
+            "specification_page": "SIZES\nf100 cm\nf110 cm\nf120 cm\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\nMetal Construction\nFIXED\nTables 63\nEXTENDABLE\nØ90 +35 cm\nØ100 +35 cm\nØ110 +35 cm\nØ120 +35 cm\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_66",
+        "name": "Atlas",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-23",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160x90 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90+48 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90+48 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Oak\nMDF Walnut\nLaminam",
+            "leg_options": "Metal Construction",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 66,
+            "specification_page": 67
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Atlas\nTable\nM-23\nart n°\nTables64\n“A surface to hold both dreams and plans.”",
+            "specification_page": "“A surface to hold both dreams and plans.”\nTables 65\n160x90 cm\n180x90 cm\nFIXED\nSIZES\n160x90+48 cm\n180x90+48 cm\nTOP\nMDF Oak\nMDF Walnut\nLaminam\nLEGS\nMetal Construction\nEXTENDABLE\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_68",
+        "name": "Titan",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-26",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160x90+48 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90+48 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90+48 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Oak",
+            "leg_options": "MDF Oak",
+            "extendable": false,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 68,
+            "specification_page": 69
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Titan\nTable\nM-26\nart n°\nTables66",
+            "specification_page": "Tables 67\n160x90+48 cm \n180x90+48 cm\nFIXED\nSIZES\nTOP\nMDF Oak\nLEGS\nMDF Oak\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_70",
+        "name": "Polaris",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-18",
+        "dimensions": null,
+        "size_options": [],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Solid Wood \nBeech\nSolid Wood Oak\nf90+35 cm\nf100+35 cm\nf110+35 cm\nf120+35 cm\n“More space, more memories.”",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 70,
+            "specification_page": 71
+        },
+        "review_flags": [
+            "No measurement evidence extracted"
+        ],
+        "raw_evidence": {
+            "product_page": "Polaris\nTable\nM-18\nart n°\nTables68\n“More space, more memories.”",
+            "specification_page": "SIZES\nf70 cm\nf80 cm\nf90 cm\nf100 cm\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\nSolid Wood \nBeech\nSolid Wood Oak\nf90+35 cm\nf100+35 cm\nf110+35 cm\nf120+35 cm\n“More space, more memories.”\nEXTENDABLE\nFIXED\nTables 69\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_72",
+        "name": "Polaris",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-18",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "90/90+35 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "90/90+35 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "120/80+35 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "70x70 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "80x80 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "90x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "120x70 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Solid Wood \nBeech\nSolid Wood Oak\n90/90+35 cm\n120/80+35 cm",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 72,
+            "specification_page": 73
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Polaris\nTable\nM-18\nart n°\nTables70",
+            "specification_page": "SIZES\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\nSolid Wood \nBeech\nSolid Wood Oak\n90/90+35 cm\n120/80+35 cm\nEXTENDABLE\nFIXED\nTables 71\n70x70 cm\n80x80 cm\n90x90 cm\n120x70 cm\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_74",
+        "name": "Storm",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-20",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160x90 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160x90+48 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180x90+48 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Oak\nMDF Walnut\nLaminam",
+            "leg_options": "Metal Construction",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 74,
+            "specification_page": 75
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Storm\nTable\nM-20\nart n°\nTables72\n",
+            "specification_page": "Tables 73\n160x90 cm\n180x90 cm\nFIXED\nSIZES\n160x90+48 cm\n180x90+48 cm\nTOP\nMDF Oak\nMDF Walnut\nLaminam\nLEGS\nMetal Construction\nEXTENDABLE\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_76",
+        "name": "Kisso",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-19",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "70x70 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "70x70 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "80x80 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "90x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "100x100 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "120x70 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Metal Construction",
+            "extendable": false,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 76,
+            "specification_page": 77
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Kisso\nTable\nM-19\nart n°\nTables74\n",
+            "specification_page": "70x70 cm\n80x80 cm \n90x90 cm \n100x100 cm \n120x70 cm\nFIXED\nTables 75\nSIZES\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\nMetal Construction\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_78",
+        "name": "Casio",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-13",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "140/90 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "140/90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160/90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180/90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "140/90+40 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160/90+40 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180/90+50 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Metal Construction",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 78,
+            "specification_page": 79
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Casio\nTable\nM-13\nart n°\nTables76",
+            "specification_page": "Tables 77\n140/90 cm\n160/90 cm\n180/90 cm\nFIXED\nSIZES\n140/90+40 cm\n160/90+40 cm\n180/90+50 cm\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\nMetal Construction\nEXTENDABLE\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_80",
+        "name": "Orion",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-12",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "160/90 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160/90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180/90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160/90+40 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "180/90+50 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Metal Construction",
+            "extendable": true,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 80,
+            "specification_page": 81
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Orion\nTable\nM-12\nart n°\nTables78\n“Where form meets function.”",
+            "specification_page": "160/90 cm\n180/90 cm\n“Where form meets function.”\nFIXED\nTables 79\nSIZES\n160/90+40 cm\n180/90+50 cm\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\nMetal Construction\nEXTENDABLE\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_82",
+        "name": "Rigel",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-11",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "140/90+35 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "140/90+35 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "160/90+40 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Solid Wood Beech\n Solid Wood Oak",
+            "extendable": true,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 82,
+            "specification_page": 83
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Rigel\nTable\nTables\nM-11\nart n°\n80\n“Simplicity that speaks volumes.”",
+            "specification_page": "“Simplicity that speaks volumes.”\nSIZES\n140/90+35 cm\n160/90+40 cm\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\n Solid Wood Beech\n Solid Wood Oak\nEXTENDABLE\nTables 81\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_84",
+        "name": "Polo",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-24",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "70x70 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "70x70 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "80x80 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "90x90 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "120x70 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLaminam",
+            "leg_options": "Metal Construction",
+            "extendable": false,
+            "fixed_sizes": true,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 84,
+            "specification_page": 85
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Polo\nTable\nM-24\nart n°\nTables82",
+            "specification_page": "Tables 83\n70x70 cm\n80x80 cm \n90x90 cm  \n120x70 cm\nFIXED\nSIZES\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLaminam\nLEGS\nMetal Construction\n"
+        }
+    },
+    {
+        "product_id": "furniture_page_86",
+        "name": "Minor",
+        "category": "Furniture",
+        "product_type": "Table",
+        "article_code": "M-15",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "60x60cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "60x60cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "70x70cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "80x80cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "90x90cm"
+            },
+            {
+                "diameter": 60.0,
+                "unit": "cm",
+                "raw": "Ø 60 cm"
+            },
+            {
+                "diameter": 70.0,
+                "unit": "cm",
+                "raw": "Ø 70 cm"
+            },
+            {
+                "diameter": 80.0,
+                "unit": "cm",
+                "raw": "Ø 80 cm"
+            },
+            {
+                "diameter": 90.0,
+                "unit": "cm",
+                "raw": "Ø 90cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech \nMDF Oak\nMDF Walnut\nMDF in colors",
+            "leg_options": "Metal Construction",
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 86,
+            "specification_page": 87
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Minor\nTable\nM-15\nart n°\nTables84\n",
+            "specification_page": "60x60cm\n70x70cm \n80x80cm \n90x90cm\nØ 60 cm\nØ 70 cm \nØ 80 cm\nØ 90cm \nTables 85\nSQUARE ROUND\nSIZES\nTOP\nMDF Beech \nMDF Oak\nMDF Walnut\nMDF in colors\nLEGS\nMetal Construction"
+        }
+    },
+    {
+        "product_id": "furniture_page_94",
+        "name": "Cloud",
+        "category": "Furniture",
+        "product_type": "Coffee Table",
+        "article_code": "KM-15",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "135/87 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "135/87 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "62/58 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "90/85 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "88/83 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLaminam",
+            "leg_options": "Metal Construction\n“Small enough to fit, \nstylish enough to stand out.”\nCloud D \n62/58 cm\nCloud B \n90/85 cm\nCloud C \n88/83 cm\nHeights\n40 cm\n43 cm\n46 cm\nCoffee Tables 93",
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 94,
+            "specification_page": 95
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Cloud\nCoffee Table\nKM-15\nart n°\nCoffee Tables92\n“Small enough to fit, \nstylish enough to stand out.”",
+            "specification_page": "SIZES\nCloud A \n135/87 cm\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLaminam\nLEGS\nMetal Construction\n“Small enough to fit, \nstylish enough to stand out.”\nCloud D \n62/58 cm\nCloud B \n90/85 cm\nCloud C \n88/83 cm\nHeights\n40 cm\n43 cm\n46 cm\nCoffee Tables 93"
+        }
+    },
+    {
+        "product_id": "furniture_page_96",
+        "name": "Delta",
+        "category": "Furniture",
+        "product_type": "Coffee Table",
+        "article_code": "KM-16",
+        "dimensions": {
+            "width": null,
+            "depth": null,
+            "height": null,
+            "unit": "cm",
+            "raw": "109x67 cm"
+        },
+        "size_options": [
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "109x67 cm"
+            },
+            {
+                "width": null,
+                "depth": null,
+                "height": null,
+                "unit": "cm",
+                "raw": "89x53 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": "MDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLaminam",
+            "leg_options": "Metal Construction\n“Crafted for you,\ndesigned by you.”\nHeights\n43 cm\n46 cm",
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 96,
+            "specification_page": 97
+        },
+        "review_flags": [
+            "Measurement format requires review"
+        ],
+        "raw_evidence": {
+            "product_page": "Delta\nCoffee Table\nKM-16\nart n°\nCoffee Tables94\n“Crafted for you,\ndesigned by you.”",
+            "specification_page": "Size A\n109x67 cm\nSize B\n89x53 cm\nCoffee Tables 95\nSIZES\nTOP\nMDF Beech\nMDF Oak\nMDF Walnut\nMDF in colors\nLaminam\nLEGS\nMetal Construction\n“Crafted for you,\ndesigned by you.”\nHeights\n43 cm\n46 cm"
+        }
+    },
+    {
+        "product_id": "furniture_page_103",
+        "name": "Chloe",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-027 A",
+        "dimensions": {
+            "width": 42.0,
+            "depth": 52.0,
+            "height": 94.0,
+            "unit": "cm",
+            "raw": "W 42 x D 52 x H 94 cm"
+        },
+        "size_options": [
+            {
+                "width": 42.0,
+                "depth": 52.0,
+                "height": 94.0,
+                "unit": "cm",
+                "raw": "W 42 x D 52 x H 94 cm"
+            },
+            {
+                "width": 42.0,
+                "depth": 54.0,
+                "height": 111.0,
+                "unit": "cm",
+                "raw": "W 42 x D 54 x H 111 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 103,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Chloe\nBar Stool\nThe Chloe bar stool in a classic style, with a modern industrial twist. Chester \nelements, combined with modern metal legs, make this bar stool unique in its \nappearance.\nW 42 x D 52 x H 94 cm\nart n° B-027 A art n° B-027 B\nW 42 x D 54 x H 111 cm\nBar Stools 101",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_105",
+        "name": "Naomi",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-034 A",
+        "dimensions": {
+            "width": 46.0,
+            "depth": 52.0,
+            "height": 94.0,
+            "unit": "cm",
+            "raw": "W 46 x D 52 x H 94 cm"
+        },
+        "size_options": [
+            {
+                "width": 46.0,
+                "depth": 52.0,
+                "height": 94.0,
+                "unit": "cm",
+                "raw": "W 46 x D 52 x H 94 cm"
+            },
+            {
+                "width": 45.0,
+                "depth": 53.0,
+                "height": 111.0,
+                "unit": "cm",
+                "raw": "W 45 x D 53 x H 111 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 105,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Naomi\nBar Stool\nA bar stool that captivates at first glance with its minimalist look and straight \nlines.\nW 46 x D 52 x H 94 cm\nart n° B-034 A art n° B-034 B\nW 45 x D 53 x H 111 cm\nBar Stools 103",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_107",
+        "name": "Zoe",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-037 A",
+        "dimensions": {
+            "width": 43.0,
+            "depth": 54.0,
+            "height": 96.0,
+            "unit": "cm",
+            "raw": "W 43 x D 54 x H 96 cm"
+        },
+        "size_options": [
+            {
+                "width": 43.0,
+                "depth": 54.0,
+                "height": 96.0,
+                "unit": "cm",
+                "raw": "W 43 x D 54 x H 96 cm"
+            },
+            {
+                "width": 43.0,
+                "depth": 54.0,
+                "height": 111.0,
+                "unit": "cm",
+                "raw": "W 43 x D 54 x H 111 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 107,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Zoe\nBar Stool\nSimple, comfortable and durable – the Zoe bar stool reflects minimalist design. \nThanks to the large free seating area, you will definitely find your favorite po-\nsition and enjoy it for hours, whether you are in your kitchen or at your favorite \nbar.\nW 43 x D 54 x H 96 cm\nart n° B-037 A art n° B-037 B\nW 43 x D 54 x H 111 cm\nBar Stools 105",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_108",
+        "name": "Alexis",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-038 A",
+        "dimensions": {
+            "width": 53.0,
+            "depth": 61.0,
+            "height": 95.0,
+            "unit": "cm",
+            "raw": "W 53 x D 61 x H 95 cm"
+        },
+        "size_options": [
+            {
+                "width": 53.0,
+                "depth": 61.0,
+                "height": 95.0,
+                "unit": "cm",
+                "raw": "W 53 x D 61 x H 95 cm"
+            },
+            {
+                "width": 53.0,
+                "depth": 61.0,
+                "height": 108.0,
+                "unit": "cm",
+                "raw": "W 53 x D 61 x H 108 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 108,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Alexis\nBar Stool\nThe Alexis bar stool is an ideal solution for a kitchen island, bar or mini bar. A \nfusion of contemporary and industrial aesthetics.\nW 53 x D 61 x H 95 cm\nart n° B-038 A art n° B-038 B\nW 53 x D 61 x H 108 cm\nBar Stools106",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_111",
+        "name": "Alexis Veneer",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-038/1 A",
+        "dimensions": {
+            "width": 53.0,
+            "depth": 61.0,
+            "height": 95.0,
+            "unit": "cm",
+            "raw": "W 53 x D 61 x H 95 cm"
+        },
+        "size_options": [
+            {
+                "width": 53.0,
+                "depth": 61.0,
+                "height": 95.0,
+                "unit": "cm",
+                "raw": "W 53 x D 61 x H 95 cm"
+            },
+            {
+                "width": 53.0,
+                "depth": 61.0,
+                "height": 108.0,
+                "unit": "cm",
+                "raw": "W 53 x D 61 x H 108 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 111,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Alexis Veneer\nBar Stool\nThe Alexis bar stool is an ideal solution for a kitchen island, bar or mini bar. A \nfusion of contemporary and industrial aesthetics.\nW 53 x D 61 x H 95 cm\nart n° B-038/1 A art n° B-038/1 B\nW 53 x D 61 x H 108 cm\nBar Stools 109",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_112",
+        "name": "Amelie",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-043 A",
+        "dimensions": {
+            "width": 55.0,
+            "depth": 50.0,
+            "height": 89.0,
+            "unit": "cm",
+            "raw": "W 55 x D 50 x H 89 cm"
+        },
+        "size_options": [
+            {
+                "width": 55.0,
+                "depth": 50.0,
+                "height": 89.0,
+                "unit": "cm",
+                "raw": "W 55 x D 50 x H 89 cm"
+            },
+            {
+                "width": 55.0,
+                "depth": 50.0,
+                "height": 106.0,
+                "unit": "cm",
+                "raw": "W 55 x D 50 x H 106 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 112,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Amelie\nBar Stool\nThe Amelie bar stool is a perfect choice for kitchen islands and mini bars. It is \ndesigned with metal legs, which are available in multiple shades, allowing you to \nchoose the best option for your space.\nW 55 x D 50 x H 89 cm\nart n° B-043 A art n° B-043 B\nW 55 x D 50 x H 106 cm\nBar Stools110",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_114",
+        "name": "Molly",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-044/1 A",
+        "dimensions": {
+            "width": 53.0,
+            "depth": 50.0,
+            "height": 90.0,
+            "unit": "cm",
+            "raw": "W 53 x D 50 x H 90 cm"
+        },
+        "size_options": [
+            {
+                "width": 53.0,
+                "depth": 50.0,
+                "height": 90.0,
+                "unit": "cm",
+                "raw": "W 53 x D 50 x H 90 cm"
+            },
+            {
+                "width": 53.0,
+                "depth": 50.0,
+                "height": 106.0,
+                "unit": "cm",
+                "raw": "W 53 x D 50 x H 106 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 114,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Molly\nBar Stool\nThe Molly bar chair is a perfect mix of contemporary charm and comfort. With its \nergonomic design, plush padded seat, and sturdy metal frame, it \noffers both style and support.\nBack of the chair can be made of oak, beech or walnut veneer.\nW 53 x D 50 x H 90 cm\nart n° B-044/1 A art n° B-044/1 B\nW 53 x D 50 x H 106 cm\nBar Stools112",
+            "specification_page": ""
+        }
+    },
+    {
+        "product_id": "furniture_page_117",
+        "name": "Dolly",
+        "category": "Furniture",
+        "product_type": "Bar Stool",
+        "article_code": "B-045 A",
+        "dimensions": {
+            "width": 55.0,
+            "depth": 50.0,
+            "height": 64.0,
+            "unit": "cm",
+            "raw": "W 55 x D 50 x H 64 cm"
+        },
+        "size_options": [
+            {
+                "width": 55.0,
+                "depth": 50.0,
+                "height": 64.0,
+                "unit": "cm",
+                "raw": "W 55 x D 50 x H 64 cm"
+            },
+            {
+                "width": 55.0,
+                "depth": 50.0,
+                "height": 79.0,
+                "unit": "cm",
+                "raw": "W 55 x D 50 x H 79 cm"
+            }
+        ],
+        "specifications": {
+            "top_options": null,
+            "leg_options": null,
+            "extendable": false,
+            "fixed_sizes": false,
+            "modules_mentioned": false
+        },
+        "source": {
+            "catalogue": "Furniture Catalogue",
+            "product_page": 117,
+            "specification_page": null
+        },
+        "review_flags": [],
+        "raw_evidence": {
+            "product_page": "Dolly\nBar Stool\nThe Dolly bar chair combines sleek design with ultimate comfort. Featuring a \nmodern, minimalist frame, it boasts a plush, cushioned seat that provides sup-\nport without sacrificing style.\nW 55 x D 50 x H 64 cm\nart n° B-045 A art n° B-045 B \nW 55 x D 50 x H 79 cm\nBar Stools 115",
+            "specification_page": ""
+        }
+    }
+]

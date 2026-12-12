@@ -1,0 +1,203 @@
+{
+    "project": "ArchAI",
+    "room_id": "room_1",
+    "layout_status": "accepted",
+    "design_brief": {
+        "room_type": "living room",
+        "design_style": "modern",
+        "color_palette": [
+            "warm beige"
+        ],
+        "atmosphere": [
+            "cozy"
+        ],
+        "materials": [
+            "wood"
+        ],
+        "furniture_requirements": [
+            "comfortable seating"
+        ],
+        "functional_requirements": [
+            "seating for four people",
+            "TV area"
+        ],
+        "seating_capacity": 4,
+        "budget": null,
+        "constraints": [],
+        "additional_preferences": []
+    },
+    "requested_seating_capacity": 4,
+    "selected_furniture_count": 4,
+    "furniture": [
+        {
+            "product_id": "furniture_page_13",
+            "name": "Alexis Veneer",
+            "article_code": "C-038/1",
+            "size_index": 0,
+            "center_m": {
+                "x": 1.5,
+                "y": 2.25
+            },
+            "rotation_deg": 0,
+            "footprint": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            1.7650000000000001,
+                            1.93
+                        ],
+                        [
+                            1.7650000000000001,
+                            2.57
+                        ],
+                        [
+                            1.2349999999999999,
+                            2.57
+                        ],
+                        [
+                            1.2349999999999999,
+                            1.93
+                        ],
+                        [
+                            1.7650000000000001,
+                            1.93
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "product_id": "furniture_page_14",
+            "name": "Oasis",
+            "article_code": "C-047/1",
+            "size_index": 0,
+            "center_m": {
+                "x": 3.0,
+                "y": 2.25
+            },
+            "rotation_deg": 0,
+            "footprint": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            3.265,
+                            1.955
+                        ],
+                        [
+                            3.265,
+                            2.545
+                        ],
+                        [
+                            2.735,
+                            2.545
+                        ],
+                        [
+                            2.735,
+                            1.955
+                        ],
+                        [
+                            3.265,
+                            1.955
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "product_id": "furniture_page_16",
+            "name": "Aurora",
+            "article_code": "C-036",
+            "size_index": 0,
+            "center_m": {
+                "x": 1.5,
+                "y": 3.75
+            },
+            "rotation_deg": 0,
+            "footprint": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            1.755,
+                            3.46
+                        ],
+                        [
+                            1.755,
+                            4.04
+                        ],
+                        [
+                            1.245,
+                            4.04
+                        ],
+                        [
+                            1.245,
+                            3.46
+                        ],
+                        [
+                            1.755,
+                            3.46
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "product_id": "furniture_page_20",
+            "name": "Naomi",
+            "article_code": "C-034",
+            "size_index": 0,
+            "center_m": {
+                "x": 3.0,
+                "y": 3.75
+            },
+            "rotation_deg": 0,
+            "footprint": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            3.25,
+                            3.455
+                        ],
+                        [
+                            3.25,
+                            4.045
+                        ],
+                        [
+                            2.75,
+                            4.045
+                        ],
+                        [
+                            2.75,
+                            3.455
+                        ],
+                        [
+                            3.25,
+                            3.455
+                        ]
+                    ]
+                ]
+            }
+        }
+    ],
+    "validation": {
+        "status": "accepted",
+        "reasons": [],
+        "review_required": [],
+        "warnings": [
+            "No window geometry was detected; window-related placement constraints are unverified.",
+            "No window geometry was detected; window-related placement constraints are unverified.",
+            "No window geometry was detected; window-related placement constraints are unverified.",
+            "No window geometry was detected; window-related placement constraints are unverified."
+        ],
+        "furniture_collisions": [],
+        "clearance_violations": []
+    },
+    "limitations": [
+        "Window-related placement constraints are unverified.",
+        "Furniture orientation and TV viewing direction are not optimized.",
+        "This is a geometric MVP layout, not a complete interior design."
+    ]
+}
